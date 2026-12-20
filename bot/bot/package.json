@@ -1,0 +1,18 @@
+{
+  "name": "bot-whatsapp-baileys",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp con Baileys: stickers, juegos y economía",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index_v3.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "pino": "^9.0.0"
+  }
+}

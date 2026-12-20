@@ -1,0 +1,15 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@12.2.3
+2 info using node@v26.13.1
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/bot/bot/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm start
+8 verbose argv "start"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-12-06T01_07_32_840Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-12-06T01_07_32_840Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 notice run bot-whatsapp-baileys@1.0.0 start
+13 notice run node index_v3.js
+14 silly logfile done cleaning log files
