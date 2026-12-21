@@ -1,0 +1,3 @@
+# El launcher usa solo la librería estándar de Python (no necesita dependencias en runtime).
+# Para compilar el ejecutable .exe en Windows se usa:
+pyinstaller>=6.0
